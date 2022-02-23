@@ -1,0 +1,1 @@
+* All user data (including but not limited to Service Bus messages, topics, queues, subscriptions) stays completely within users browsers and never sent to Cloud Bricks backend systems or to any 3rd party.
