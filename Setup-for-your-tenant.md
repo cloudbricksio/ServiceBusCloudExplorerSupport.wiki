@@ -5,6 +5,7 @@ First a SaaS subscription need to be created from Azure Portal or Azure Marketpl
 <br>
 <br>
 **Step 1 -** Navigate to SaaS resources page in Azure Portal.
+
 ![image](https://user-images.githubusercontent.com/86273862/161958705-6119c9d7-9ab3-4f1a-bf51-bc26a4dc7dcc.png)
 <br>
 <br>
