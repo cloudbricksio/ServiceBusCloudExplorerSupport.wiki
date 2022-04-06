@@ -16,6 +16,7 @@ Users have to consent on the following:
 4. **Maintain access to data you have give it access to**. This is required to be able to use refresh tokens to avoid having to log in users every time they use the app.
 
 ![Consent Screen](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
+
 [[Open Image]](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
 
 
