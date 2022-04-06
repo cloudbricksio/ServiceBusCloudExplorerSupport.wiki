@@ -4,7 +4,8 @@
    - For users who wants to peek/receive messages via user identity, they must be granted at least `Azure Service Bus Data Receiver` role on the entity they want to receive from.
 
 The following screenshot is showing the 3 permissions applied on a Resource Group level:
-![iam](https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png)
+![Required Permissions](https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png)
+[[Open Image]](https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png)
 
 # Consent
 During the first time any user logs in to the app, a consent screen will show up (if your organization administrator didn't consent on behalf of all users).
@@ -14,7 +15,8 @@ Users have to consent on the following:
 3. **View your basic profile**. This is required to log in users and get access to basic information like user email.
 4. **Maintain access to data you have give it access to**. This is required to be able to use refresh tokens to avoid having to log in users every time they use the app.
 
-![consent screen](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
+![Consent Screen](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
+[[Open Image]](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
 
 
 # Usage
@@ -24,5 +26,6 @@ Users have to consent on the following:
 - Select any required entity: topics, topic subscriptions, queues
 - On the right-hand side, you should see the actions that can be performed on the entity i.e. send, peek, receive, and replay.
 
-![0012](https://user-images.githubusercontent.com/86273862/161953774-42eaa60f-c08f-4f7f-8f76-55dce8af3cd1.PNG)
+![Service Bus Cloud Explorer UI](https://user-images.githubusercontent.com/86273862/161953774-42eaa60f-c08f-4f7f-8f76-55dce8af3cd1.PNG)
+[[Open Image]](https://user-images.githubusercontent.com/86273862/161953774-42eaa60f-c08f-4f7f-8f76-55dce8af3cd1.PNG)
 
