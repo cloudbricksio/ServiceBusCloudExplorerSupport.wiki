@@ -44,6 +44,7 @@ The following steps is showing how to setup your tenant users to have access to 
 <br>
 <br>
 **All done!** With that the status of your subscription should be "subscribed" and all your tenant users will be able to use the app. You can now just point your users  to [servicebus.cloudbricks.io](https://servicebus.cloudbricks.io/)
+
 ![027](https://user-images.githubusercontent.com/86273862/161963170-c42878ee-30a4-4ef2-a47a-b45c72c29cde.png)
 
 
