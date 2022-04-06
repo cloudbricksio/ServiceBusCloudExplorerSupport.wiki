@@ -37,6 +37,7 @@ First a SaaS subscription need to be created from Azure Portal or Azure Marketpl
 
 ## Activate subscription in Service Bus Explorer App
 **Step 7-** Log in and provide consent if needed.
+For more information about Consent process please read: [Consent process](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/wiki/Getting-started#consent)
 <br>
 <br>
 **Step 8-** In subscription details page, confirm your tenant id that you need to subscribe for and click `Confirm and activate subscription` button.
