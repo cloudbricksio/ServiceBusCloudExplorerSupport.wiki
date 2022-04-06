@@ -1,4 +1,3 @@
-# Setup for your tenant
 The following steps is showing how to setup your tenant users to have access to Service Bus Cloud Explorer app. Usually these steps are performed by a tenant administrator, however, any user who's able to create `SaaS` resources -usually granted via `Owner` access to any Azure subscription- can perform these steps. Note that these steps need to be performed only once for the organization (per Azure AD tenant).
 
 ## Creating SaaS subscription in Azure Portal
