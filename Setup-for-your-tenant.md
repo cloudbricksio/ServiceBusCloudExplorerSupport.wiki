@@ -1,0 +1,54 @@
+# Setup for your tenant
+
+The following steps is showing how to setup your tenant users to have access to Service Bus Cloud Explorer. Usually these steps are performed by a tenant administrator, however, any user who is able to create `SaaS` resources -usually granted via `Owner` access to any Azure subscription- can perform these steps.
+<br>
+<br>
+**Step 1 -** Navigate to SaaS resources page in Azure Portal.
+
+![image](https://user-images.githubusercontent.com/86273862/161958705-6119c9d7-9ab3-4f1a-bf51-bc26a4dc7dcc.png)
+<br>
+<br>
+**Step 2 -** Click "Create" to create a new SaaS resource.
+
+![023](https://user-images.githubusercontent.com/86273862/161957614-c5cc2f8b-9d4a-43ea-a621-e0e827faa476.png)
+<br>
+<br>
+**Step 3 -** Locate "Service Bus Explorer" app and navigate to it. Then click "Subscribe" button.
+
+![024](https://user-images.githubusercontent.com/86273862/161958420-7efa8090-31db-468a-b104-8d7c2f0a8ae2.png)
+
+<br>
+<br>
+**Step 4 -** Choose the Azure Subscription and the Resource group where the SaaS resource will be created in and provide a name for the SaaS resource and continue to the next step.
+
+![025](https://user-images.githubusercontent.com/86273862/161959513-93453340-183e-4354-8897-bceb1f5d5f21.png)
+<br>
+<br>
+**Step 5 -** Review all details including product, plan, terms of use and cost information. If everything looks good, click "Subscribe"
+
+![image](https://user-images.githubusercontent.com/86273862/161960889-e8a6adf1-c710-47e6-8a78-ca78bde6a518.png)
+<br>
+<br>
+**Step 6-** Wait for few minutes until the button "Configure account now" is enabled. Then click the button to be redirected to Service Bus Explorer App to finish setup.
+
+![image](https://user-images.githubusercontent.com/86273862/161961561-32bbdddb-6583-4306-a3b8-88311a928ebc.png)
+<br>
+<br>
+**Step 7-** Log in and provide consent if needed.
+<br>
+<br>
+**Step 8-** In subscription details page, confirm your tenant id that you need to subscribe for and click "Confirm and activate subscription"
+
+![026](https://user-images.githubusercontent.com/86273862/161962311-4b19ea1a-e769-4849-97c9-7cb5d14aea2d.png)
+<br>
+<br>
+**All done!** With that the status of your subscription should be "subscribed" and all your tenant users will be able to use the app. You can now just point your users  to [servicebus.cloudbricks.io](https://servicebus.cloudbricks.io/)
+![027](https://user-images.githubusercontent.com/86273862/161963170-c42878ee-30a4-4ef2-a47a-b45c72c29cde.png)
+
+
+
+
+
+
+
+
