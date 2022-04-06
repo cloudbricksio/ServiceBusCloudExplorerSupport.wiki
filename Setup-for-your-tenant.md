@@ -19,6 +19,7 @@ The following steps is showing how to setup your tenant users to have access to 
 
 <br>
 <br>
+
 **Step 4 -** Choose the Azure Subscription and the Resource group where the SaaS resource will be created in and provide a name for the SaaS resource and continue to the next step.
 
 ![025](https://user-images.githubusercontent.com/86273862/161959513-93453340-183e-4354-8897-bceb1f5d5f21.png)
