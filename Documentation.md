@@ -1,5 +1,3 @@
-# Service Bus Cloud Explorer
-
 ## Introduction
 Service Bus Cloud Explorer is a Cloud application that makes it super easy to develop on and support of Azure Service Bus entities using your Azure Active Directory credentials.
 
