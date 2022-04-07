@@ -33,7 +33,7 @@ First a SaaS subscription need to be created from Azure Portal or Azure Marketpl
 <br>
 **Step 6-** Wait for few minutes until the button `Configure account now` button is enabled. Then click the button to be redirected to Service Bus Explorer App to finish setup and activate subscription.
 
-![image](https://user-images.githubusercontent.com/86273862/161961561-32bbdddb-6583-4306-a3b8-88311a928ebc.png)
+![028](https://user-images.githubusercontent.com/86273862/162335786-8d83285c-20eb-4f10-87a3-7d12a01808e4.png)
 
 ## Activate subscription in Service Bus Explorer App
 **Step 7-** Log in and provide consent if needed.
