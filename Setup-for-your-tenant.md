@@ -14,7 +14,7 @@ First a SaaS subscription need to be created from Azure Portal or Azure Marketpl
 ![023](https://user-images.githubusercontent.com/86273862/161957614-c5cc2f8b-9d4a-43ea-a621-e0e827faa476.png)
 <br>
 <br>
-**Step 3 -** Locate "Service Bus Explorer" app and navigate to it. Then click `Subscribe` button.
+**Step 3 -** Locate **Service Bus Cloud Explorer** app and navigate to it. Then click `Subscribe` button.
 
 ![024](https://user-images.githubusercontent.com/86273862/161958420-7efa8090-31db-468a-b104-8d7c2f0a8ae2.png)
 
