@@ -134,10 +134,21 @@ The following example is for an exported JSON document:
 [Message schema definition](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest)
 
 ## Send Messages
-TBC
+To send messages switch to `Send` tab. Sending messages requires sender permission on the target entity.
+
+![image](https://user-images.githubusercontent.com/86273862/165932313-ed93d3e5-2778-4a15-930a-7f18395f1da4.png)
+
 
 ### Import Messages
-TBC
+To send multiple messages you can switch to `Import mode` where you can upload a JSON file with an array of messages following schema defined [here](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest). 
+
+![image](https://user-images.githubusercontent.com/86273862/165932950-0c53e145-bdfb-42a3-89aa-9003c724ea88.png)
+
+####  `messageId` handling during import
+By default even if JSON file includes messages with `messageId` property; the app removes those properties to avoid the chance of having messages with duplicate `messageId` properties. To change that behaviour turn off `Generate Message Ids` option.
+
+![image](https://user-images.githubusercontent.com/86273862/165933522-8c120219-c191-4307-964b-60ef59517650.png)
+
 
 ## Peek Messages
 TBC
