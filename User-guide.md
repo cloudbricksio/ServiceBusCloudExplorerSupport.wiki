@@ -56,5 +56,14 @@ Users can set selected entity by clicking a topic, queue or subscription on the 
 
 ![image](https://user-images.githubusercontent.com/86273862/165922355-808fe684-9c66-4b35-bd19-c0e2fccf4da7.png)
 
+# Access Service Bus Messages
+In the middle of the screen, the tab navigation is showing all the actions that can be performed on Service Bus messages: `Browse`, `Send`, `Peek`, `Receive` and `Replay`.
+
+## Browse Messages
+Browser messages enables users to browse all messages in `queues` and `subscriptions` without locking them (i.e. message retry count will not be increased upon reading messages). For more information check [message-browsing](https://docs.microsoft.com/en-us/azure/service-bus-messaging/message-browsing).
+
+![image](https://user-images.githubusercontent.com/86273862/165925599-2fb32f27-819d-4c90-adcc-d7c5df248da4.png)
+
+
 
 
