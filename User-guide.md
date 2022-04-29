@@ -73,6 +73,12 @@ Use the filtering functionality to filter rows of the grid via a particular crit
 Browse messages grid by-default displays few of the most important columns. However, you can use the show/hide column features to control what should be displayed.
 
 ![image](https://user-images.githubusercontent.com/86273862/165927035-5d982e3d-7203-4e3e-9abd-0e1f845b4ffe.png)
+
+### Ordering
+Use the ordering functionality to order by any column ascending or descending.
+
+![image](https://user-images.githubusercontent.com/86273862/165927554-3ea7618b-7f4e-46f0-b9fe-f4101243cdc6.png)
+
  
 
 
