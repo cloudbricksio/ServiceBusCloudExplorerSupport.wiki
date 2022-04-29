@@ -3,10 +3,10 @@
 ## Setup for your tenant
 To setup Service Bus Cloud Explorer to be used for your tenant; create a `Service Bus Cloud Explorer` resource in Azure Portal or from [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cloudbricks1626490617482.service_bus_sas_1?tab=Overview). For more details on setup process; please visit: [Setup in your tenant](./Setup-for-your-tenant) page.
 
-## Start the app
+## Start the app and login
 To start Service Bus Cloud Explorer; users need to navigate to [servicebus.cloudbricks.io](https://servicebus.cloudbricks.io/) and login with their organization accounts.
 
-## Provide Consent
+### Provide Consent
 During the first time any user logs in to the app, a consent screen will show up (if your organization administrator didn't consent on behalf of all users).
 Users have to consent on the following:
 1. **Access Azure Service Management As you**. This is required as the app users Azure Service Management APIs to load all namespaces, topics, queues and other information like active message counts and dead letter queue counts.
@@ -15,6 +15,12 @@ Users have to consent on the following:
 4. **Maintain access to data you have give it access to**. This is required to be able to use refresh tokens to avoid having to log in users every time they use the app.
 
 ![Consent Screen](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
+
+## Log out
+The name of the logged-in user will appear in the application top bar. To log out; click on user name and click `log out` button from the popup menue.
+
+![image](https://user-images.githubusercontent.com/86273862/165924361-ace95e89-c293-488a-83d8-d8ee5b1a7a5c.png)
+
 
 ## Authenticate via user identity
 The default method to authenticate to Service Bus entities is via user's Azure AD identity. 
