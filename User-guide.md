@@ -30,11 +30,7 @@ The following screenshot is showing the permissions applied on a Resource Group 
 ![Required Permissions](https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png)
 
 # Explore Service Bus Entities
-On the left sidebar, a tree of all namespaces in which the logged-in user have access to will show up:
-
-![image](https://user-images.githubusercontent.com/86273862/165920109-08cf2bcd-9a2b-4caf-b33c-48bbc66801d5.png)
-
-Users can expand nodes of the tree, which will load selected entities i.e. topics, queues and subscriptions on demand. Multiple namespaces can be expanded at the same time:
+On the left sidebar, a tree of all namespaces in which the logged-in user have access to will show up. Users can expand nodes of the tree, which will load selected entities i.e. topics, queues and subscriptions on demand. Multiple namespaces can be expanded at the same time:
 
 ![image](https://user-images.githubusercontent.com/86273862/165920481-a7e93d28-10a5-4d24-9326-c57fd0c8c7a9.png)
 
