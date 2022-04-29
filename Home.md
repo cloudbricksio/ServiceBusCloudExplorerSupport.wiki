@@ -20,7 +20,7 @@ Service Bus Cloud Explorer is a software as a service that helps Development, De
 * Generate short lived SAS tokens for temporarily access
 
 # Getting Started
-* [Setup in your tenant (for administrators)](./Setup-for-your-tenant)
-* [Getting started (for users)](./Getting-started)
+* [User guide](./User-guide)
+* [Setup in your tenant](./Setup-for-your-tenant)
 
  
