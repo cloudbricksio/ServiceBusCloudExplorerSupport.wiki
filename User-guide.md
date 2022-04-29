@@ -133,6 +133,20 @@ The following example is for an exported JSON document:
 ``` 
 [Message schema definition](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest)
 
+## Send Messages
+TBC
+
+### Import Messages
+TBC
+
+## Peek Messages
+TBC
+
+## Receive Messages
+TBC
+
+## Replay Messages
+TBC 
  
 
 
