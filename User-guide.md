@@ -60,10 +60,20 @@ Users can set selected entity by clicking a topic, queue or subscription on the 
 In the middle of the screen, the tab navigation is showing all the actions that can be performed on Service Bus messages: `Browse`, `Send`, `Peek`, `Receive` and `Replay`.
 
 ## Browse Messages
-Browser messages enables users to browse all messages in `queues` and `subscriptions` without locking them (i.e. message retry count will not be increased upon reading messages). For more information check [message-browsing](https://docs.microsoft.com/en-us/azure/service-bus-messaging/message-browsing).
+Browse messages enables users to browse all messages in `queues` and `subscriptions` without locking them (i.e. message retry count will not be increased upon reading messages). For more information check [message-browsing](https://docs.microsoft.com/en-us/azure/service-bus-messaging/message-browsing).
 
 ![image](https://user-images.githubusercontent.com/86273862/165925599-2fb32f27-819d-4c90-adcc-d7c5df248da4.png)
 
+### Filtering
+Use the filtering functionality to filter rows of the grid via a particular criteria. 
+
+![image](https://user-images.githubusercontent.com/86273862/165926540-147b2cab-33ac-42cd-b3d9-ade10822edd2.png)
+
+### Show/Hide columns
+Browse messages grid by-default displays few of the most important columns. However, you can use the show/hide column features to control what should be displayed.
+
+![image](https://user-images.githubusercontent.com/86273862/165927035-5d982e3d-7203-4e3e-9abd-0e1f845b4ffe.png)
+ 
 
 
 
