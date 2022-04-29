@@ -100,8 +100,7 @@ Click `Export all` button to export all messages currently loaded in memory in J
 
 ![image](https://user-images.githubusercontent.com/86273862/165930021-dca4a9b8-b01e-48c8-b61e-8e45f862620a.png)
 
-### Export message schema
-Export functionality exports a JSON array of object where each object represents a message.
+Export functionality exports a JSON array of objects where each object represents a message where message schema is defined (here)[https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest].
 
 The following example is for an exported JSON document:
 ```JSON
