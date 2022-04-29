@@ -92,7 +92,7 @@ In the paging section you can see exactly how many messages loaded in memory.
 Click on any row on the grid to select the message and reveal its full details in the right sidebar.
 Press `ctrl` and click a selected row to unselect.
 
-![image](https://user-images.githubusercontent.com/86273862/165929413-326ce669-8a0d-4f8b-9401-48166b020b8c.png)
+![image](https://user-images.githubusercontent.com/86273862/165929748-12b5e3a2-f0ca-4291-be06-af9646191e4a.png)
 
 
 
