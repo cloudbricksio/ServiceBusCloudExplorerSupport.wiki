@@ -1,4 +1,10 @@
-# User permissions
+# Authenticate via user identity
+The default method to authenticate to Service Bus entities is via user's Azure AD identity. 
+
+![image](https://user-images.githubusercontent.com/86273862/165916917-aca22da7-8946-48d1-a07c-5d364384748c.png)
+
+A basic read access over Service Bus namespaces is enough to populate all entities in left sidebar.
+In addition to that; the following permissions might be needed: 
    - To send messages via user identity; users need `Azure Service Bus Data Sender` permission.
    - To peek or receive messages via user identity; users need `Azure Service Bus Data Receiver` permission.
 
