@@ -1,13 +1,11 @@
-# Prerequisites
-   - Before using the application, users must have at least `Reader` access to the Azure Service Bus namespaces via Access control (IAM), usually this assignment is done on the Subscription or Resource Group level.
-   - For users who wants to send messages via user identity, they must be granted at least `Azure Service Bus Data Sender` role on the entity they want to send to.
-   - For users who wants to peek/receive messages via user identity, they must be granted at least `Azure Service Bus Data Receiver` role on the entity they want to receive from.
+# User permissions
+   - To send messages via user identity; users need `Azure Service Bus Data Sender` permission.
+   - To peek or receive messages via user identity; users need `Azure Service Bus Data Receiver` permission.
 
-The following screenshot is showing the 3 permissions applied on a Resource Group level:
+The following screenshot is showing the permissions applied on a Resource Group level:
 ![Required Permissions](https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png)
-[[Open Image]](https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png)
 
-# Consent
+# Required Consent
 During the first time any user logs in to the app, a consent screen will show up (if your organization administrator didn't consent on behalf of all users).
 Users have to consent on the following:
 1. **Access Azure Service Management As you**. This is required as the app users Azure Service Management APIs to load all namespaces, topics, queues and other information like active message counts and dead letter queue counts.
@@ -28,5 +26,4 @@ Users have to consent on the following:
 - On the right-hand side, you should see the actions that can be performed on the entity i.e. send, peek, receive, and replay.
 
 ![Service Bus Cloud Explorer UI](https://user-images.githubusercontent.com/86273862/161953774-42eaa60f-c08f-4f7f-8f76-55dce8af3cd1.PNG)
-[[Open Image]](https://user-images.githubusercontent.com/86273862/161953774-42eaa60f-c08f-4f7f-8f76-55dce8af3cd1.PNG)
 
