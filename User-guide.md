@@ -15,9 +15,6 @@ Users have to consent on the following:
 
 ![Consent Screen](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
 
-[[Open Image]](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
-
-
 # Usage
 - Navigate to https://servicebus.cloudbricks.io/
 - Log in via your organization account if needed.
