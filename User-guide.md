@@ -100,6 +100,60 @@ Click `Export all` button to export all messages currently loaded in memory in J
 
 ![image](https://user-images.githubusercontent.com/86273862/165930021-dca4a9b8-b01e-48c8-b61e-8e45f862620a.png)
 
+### Export message schema
+Export functionality exports a JSON array of object where each object represents a message.
+
+The following example is for an exported JSON document:
+```JSON
+[
+    {
+        "messageId": "631cc5679d4741fe8f2e57b0fea03b81",
+        "body": {
+            "foo": "bar"
+        },
+        "timeToLive": 1209600000,
+        "sequenceNumber": {
+            "low": 152,
+            "high": 0,
+            "unsigned": false
+        },
+        "deliveryCount": 10,
+        "applicationProperties": {
+            "DeadLetterReason": "MaxDeliveryCountExceeded",
+            "DeadLetterErrorDescription": "Message could not be consumed after 10 delivery attempts."
+        },
+        "contentType": "application/json",
+        "state": "active",
+        "enqueuedTimeUtc": "2022-04-15T04:39:52.127Z",
+        "lockedUntilUtc": "2022-04-26T06:17:23.204Z",
+        "deadLetterReason": "MaxDeliveryCountExceeded",
+        "deadLetterErrorDescription": "Message could not be consumed after 10 delivery attempts.",
+        "expiresAtUtc": "2022-04-29T04:39:52.127Z"
+    },
+    {
+        "messageId": "2fdd3cd551da4c77bf9f629e571a830f",
+        "body": "hello world!",
+        "timeToLive": 1209600000,
+        "sequenceNumber": {
+            "low": 153,
+            "high": 0,
+            "unsigned": false
+        },
+        "deliveryCount": 2,
+        "applicationProperties": {
+            "DeadLetterReason": "TTLExpiredException",
+            "DeadLetterErrorDescription": "The message expired and was dead lettered."
+        },
+        "contentType": "application/json",
+        "state": "active",
+        "enqueuedTimeUtc": "2022-04-15T04:39:56.460Z",
+        "lockedUntilUtc": "2022-04-20T02:19:49.275Z",
+        "deadLetterReason": "TTLExpiredException",
+        "deadLetterErrorDescription": "The message expired and was dead lettered.",
+        "expiresAtUtc": "2022-04-29T04:39:56.460Z"
+    }
+]
+``` 
 
 
  
