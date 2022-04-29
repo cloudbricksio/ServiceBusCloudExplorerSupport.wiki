@@ -1,3 +1,9 @@
+# Setup
+To setup Service Bus Cloud Explorer to be used for your tenant; create a `Service Bus Cloud Explorer` resource in Azure Portal or from [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cloudbricks1626490617482.service_bus_sas_1?tab=Overview). For more details on setup process; please visit: [Setup in your tenant](./Setup-for-your-tenant) page.
+
+# Start the app
+To start Service Bus Cloud Explorer; navigate to [servicebus.cloudbricks.io](https://servicebus.cloudbricks.io/) and login with your organization account.
+
 # Authenticate via user identity
 The default method to authenticate to Service Bus entities is via user's Azure AD identity. 
 
