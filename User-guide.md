@@ -128,32 +128,10 @@ The following example is for an exported JSON document:
         "deadLetterReason": "MaxDeliveryCountExceeded",
         "deadLetterErrorDescription": "Message could not be consumed after 10 delivery attempts.",
         "expiresAtUtc": "2022-04-29T04:39:52.127Z"
-    },
-    {
-        "messageId": "2fdd3cd551da4c77bf9f629e571a830f",
-        "body": "hello world!",
-        "timeToLive": 1209600000,
-        "sequenceNumber": {
-            "low": 153,
-            "high": 0,
-            "unsigned": false
-        },
-        "deliveryCount": 2,
-        "applicationProperties": {
-            "DeadLetterReason": "TTLExpiredException",
-            "DeadLetterErrorDescription": "The message expired and was dead lettered."
-        },
-        "contentType": "application/json",
-        "state": "active",
-        "enqueuedTimeUtc": "2022-04-15T04:39:56.460Z",
-        "lockedUntilUtc": "2022-04-20T02:19:49.275Z",
-        "deadLetterReason": "TTLExpiredException",
-        "deadLetterErrorDescription": "The message expired and was dead lettered.",
-        "expiresAtUtc": "2022-04-29T04:39:56.460Z"
     }
 ]
 ``` 
-
+[Message schema definition](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest)
 
  
 
