@@ -80,7 +80,11 @@ Use the ordering functionality to order by any column ascending or descending.
 ![image](https://user-images.githubusercontent.com/86273862/165927554-3ea7618b-7f4e-46f0-b9fe-f4101243cdc6.png)
 
 ### Apply limit
-If you're dealing with a large number of messages you can use the limit dropdown to define an approximate limit on number of messages to retrieve to save time and resources. In the paging section you can see exactly how many messages loaded in memory.
+If you're dealing with a large number of messages you can use the limit dropdown to define an approximate number of messages to retrieve to save time and resources. 
+* Loading messages will `pause` if number of loaded messages equals or more than defined limit. 
+* Loading messages will `resume` if number of loaded messages are less than limit. 
+
+In the paging section you can see exactly how many messages loaded in memory.
 
 ![image](https://user-images.githubusercontent.com/86273862/165928269-872492ea-92ad-4337-ad8f-03dfe8f7638d.png)
 
