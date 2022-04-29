@@ -17,7 +17,7 @@ In addition to that; the following permissions might be needed:
 The following screenshot is showing the permissions applied on a Resource Group level:
 ![Required Permissions](https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png)
 
-# Required Consent
+# Provide Consent
 During the first time any user logs in to the app, a consent screen will show up (if your organization administrator didn't consent on behalf of all users).
 Users have to consent on the following:
 1. **Access Azure Service Management As you**. This is required as the app users Azure Service Management APIs to load all namespaces, topics, queues and other information like active message counts and dead letter queue counts.
