@@ -1,6 +1,6 @@
 # Service Bus Message Interface
 
-The following table describes the interface of the message to be sent to Service Bus. [Source](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest)
+The following table describes the interface of the message to be sent to Service Bus. [(Source)](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest)
 
 <table class="nameValue table table-sm table-stacked-mobile" aria-label="Properties">
 <tbody><tr>
