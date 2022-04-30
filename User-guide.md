@@ -176,6 +176,10 @@ Replay functionality can be used to resubmit messages ended up in `dead-letter` 
 
 ![image](https://user-images.githubusercontent.com/86273862/166084635-59a44099-c430-4cf9-b051-9314fd297203.png)
  
+All replay operations will be show up in `Event Log` table.
+
+![image](https://user-images.githubusercontent.com/86273862/166084900-97caefd6-caa1-43cc-98cb-d83f70f44cc4.png)
+
  
 
 
