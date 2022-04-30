@@ -239,11 +239,19 @@ Peeked messages will show up in `Event Log` view. Click on status or message URL
 ## Receive Messages
 Receiving is a *Destructive Read* operation of messages and will permanently delete the message(s) from Service Bus. To receive/delete a single or multiple messages; switch to `receive` tab, select number of messages to receive and click `receive` button.
 
-![image](https://user-images.githubusercontent.com/86273862/166084351-6d42cf8b-61c1-4925-97d9-9852c247bf87.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/166084351-6d42cf8b-61c1-4925-97d9-9852c247bf87.png">
+<img src="https://user-images.githubusercontent.com/86273862/166084351-6d42cf8b-61c1-4925-97d9-9852c247bf87.png" />
+</a>
+</div>
 
 Received/deleted messages will show up in `Event Log` view. Click on status or message URLs to see all the details of those messages and the entire operation.
 
-![image](https://user-images.githubusercontent.com/86273862/166084396-bf21f238-8781-44cb-acf0-e926c6045326.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/166084396-bf21f238-8781-44cb-acf0-e926c6045326.png">
+<img src="https://user-images.githubusercontent.com/86273862/166084396-bf21f238-8781-44cb-acf0-e926c6045326.png" />
+</a>
+</div>
 
 
 ## Replay Messages
@@ -251,11 +259,19 @@ Replay functionality can be used to resubmit messages ended up in `dead-letter` 
 
 **Note** Replaying messages in a `subscription`'s `dead-letter` queue will resubmit messages to subscription's topic. If topic has multiple subscriptions this may -based on filters- end up submitting messages into other subscriptions.
 
-![image](https://user-images.githubusercontent.com/86273862/166084635-59a44099-c430-4cf9-b051-9314fd297203.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/166084635-59a44099-c430-4cf9-b051-9314fd297203.png">
+<img src="https://user-images.githubusercontent.com/86273862/166084635-59a44099-c430-4cf9-b051-9314fd297203.png" />
+</a>
+</div>
  
 All replay operations will be show up in `Event Log` table.
 
-![image](https://user-images.githubusercontent.com/86273862/166084900-97caefd6-caa1-43cc-98cb-d83f70f44cc4.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/166084900-97caefd6-caa1-43cc-98cb-d83f70f44cc4.png">
+<img src="https://user-images.githubusercontent.com/86273862/166084900-97caefd6-caa1-43cc-98cb-d83f70f44cc4.png" />
+</a>
+</div>
 
  
 
