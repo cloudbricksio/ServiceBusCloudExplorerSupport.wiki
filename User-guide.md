@@ -132,19 +132,31 @@ If you're dealing with a large number of messages you can use the limit dropdown
 
 In the paging section you can see exactly how many messages loaded in memory.
 
-![image](https://user-images.githubusercontent.com/86273862/165928269-872492ea-92ad-4337-ad8f-03dfe8f7638d.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165928269-872492ea-92ad-4337-ad8f-03dfe8f7638d.png">
+<img src="https://user-images.githubusercontent.com/86273862/165928269-872492ea-92ad-4337-ad8f-03dfe8f7638d.png" />
+</a>
+</div>
 
 ### Show Message Details
 Click on any row on the grid to select the message and reveal its full details in the right sidebar.
 Press `ctrl` and click a selected row to unselect.
 
-![image](https://user-images.githubusercontent.com/86273862/165929748-12b5e3a2-f0ca-4291-be06-af9646191e4a.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165929748-12b5e3a2-f0ca-4291-be06-af9646191e4a.png">
+<img src="https://user-images.githubusercontent.com/86273862/165929748-12b5e3a2-f0ca-4291-be06-af9646191e4a.png" />
+</a>
+</div>
 
 
 ### Export Messages
 Click `Export all` button to export all messages currently loaded in memory in JSON format.
 
-![image](https://user-images.githubusercontent.com/86273862/165930021-dca4a9b8-b01e-48c8-b61e-8e45f862620a.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165930021-dca4a9b8-b01e-48c8-b61e-8e45f862620a.png">
+<img src="https://user-images.githubusercontent.com/86273862/165930021-dca4a9b8-b01e-48c8-b61e-8e45f862620a.png" />
+</a>
+</div>
 
 Export functionality exports a JSON array of objects where each object represents a message where message schema is defined [here](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest).
 
