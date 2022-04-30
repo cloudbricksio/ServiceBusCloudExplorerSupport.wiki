@@ -31,8 +31,11 @@ The name of the logged-in user will appear in the application top bar. To log ou
 
 ## Authenticate via user identity
 The default method to authenticate to Service Bus entities is via user's Azure AD identity. 
-
-![image](https://user-images.githubusercontent.com/86273862/165916917-aca22da7-8946-48d1-a07c-5d364384748c.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165916917-aca22da7-8946-48d1-a07c-5d364384748c.png">
+<img width="50%" src="https://user-images.githubusercontent.com/86273862/165916917-aca22da7-8946-48d1-a07c-5d364384748c.png" />
+</a>
+</div>
 
 A basic read access over Service Bus namespaces is enough to populate all entities in left sidebar.
 In addition to that; the following permissions might be needed: 
