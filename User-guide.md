@@ -21,10 +21,13 @@ Users have to consent on the following:
 </div>
 
 ## Log out
-The name of the logged-in user will appear in the application top bar. To log out; click on user name and click `log out` button from the popup menue.
+The name of the logged-in user will appear in the application top bar. To log out; click on user name and click `log out` button from the popup menu.
 
-![image](https://user-images.githubusercontent.com/86273862/165924361-ace95e89-c293-488a-83d8-d8ee5b1a7a5c.png)
-
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165924361-ace95e89-c293-488a-83d8-d8ee5b1a7a5c.png">
+<img src="https://user-images.githubusercontent.com/86273862/165924361-ace95e89-c293-488a-83d8-d8ee5b1a7a5c.png" />
+</a>
+</div>
 
 ## Authenticate via user identity
 The default method to authenticate to Service Bus entities is via user's Azure AD identity. 
