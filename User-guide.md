@@ -14,7 +14,11 @@ Users have to consent on the following:
 3. **View your basic profile**. This is required to log in users and get access to basic information like user email.
 4. **Maintain access to data you have give it access to**. This is required to be able to use refresh tokens to avoid having to log in users every time they use the app.
 
-![Consent Screen](https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG">
+<img width="100%" src="https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG" />
+</a>
+</div>
 
 ## Log out
 The name of the logged-in user will appear in the application top bar. To log out; click on user name and click `log out` button from the popup menue.
