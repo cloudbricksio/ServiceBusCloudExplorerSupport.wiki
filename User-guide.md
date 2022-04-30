@@ -170,7 +170,12 @@ Received/deleted messages will show up in `Event Log` view. Click on status or m
 
 
 ## Replay Messages
-TBC 
+Replay functionality can be used to resubmit messages ended up in `dead-letter` queues and submitting them to either `queues` or `topics` and optionally delete messages from `dead-letter` queues after being resubmitted. 
+
+**Note** Replaying messages in a `subscription`'s `dead-letter` queue will resubmit messages to subscription's topic. If topic has multiple subscriptions this may -based on filters- end up submitting messages into other subscriptions.
+
+![image](https://user-images.githubusercontent.com/86273862/166084635-59a44099-c430-4cf9-b051-9314fd297203.png)
+ 
  
 
 
