@@ -52,12 +52,20 @@ The following screenshot is showing the permissions applied on a Resource Group 
 # Explore Service Bus Entities
 On the left sidebar, a tree of all namespaces in which the logged-in user have access to will show up. Users can expand nodes of the tree, which will load selected entities i.e. topics, queues and subscriptions on demand. Multiple namespaces can be expanded at the same time:
 
-![image](https://user-images.githubusercontent.com/86273862/165920481-a7e93d28-10a5-4d24-9326-c57fd0c8c7a9.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165920481-a7e93d28-10a5-4d24-9326-c57fd0c8c7a9.png">
+<img src="https://user-images.githubusercontent.com/86273862/165920481-a7e93d28-10a5-4d24-9326-c57fd0c8c7a9.png" />
+</a>
+</div>
 
 ## Filter entities 
 Users can filter topic and queues by name to narrow down the tree to a subset or a specific entity.
 
-![image](https://user-images.githubusercontent.com/86273862/165921667-9a8b118c-e42a-47cb-8657-32b525373b03.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165921667-9a8b118c-e42a-47cb-8657-32b525373b03.png">
+<img src="https://user-images.githubusercontent.com/86273862/165921667-9a8b118c-e42a-47cb-8657-32b525373b03.png" />
+</a>
+</div>
 
 ## Message counts
 In left sidebar you can see `active` and `dead-lettered` message counts for all entities in the format: `[active], [dead-lettered]`.
