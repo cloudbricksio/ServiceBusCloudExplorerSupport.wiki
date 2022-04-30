@@ -160,7 +160,14 @@ Peeked messages will show up in `Event Log` view. Click on status or message URL
  
 
 ## Receive Messages
-TBC
+Receiving is a *Destructive Read* operation of messages and will permanently delete the message(s) from Service Bus. To receive/delete a single or multiple messages; switch to `receive` tab, select number of messages to receive and click `receive` button.
+
+![image](https://user-images.githubusercontent.com/86273862/166084351-6d42cf8b-61c1-4925-97d9-9852c247bf87.png)
+
+Received/deleted messages will show up in `Event Log` view. Click on status or message URLs to see all the details of those messages and the entire operation.
+
+![image](https://user-images.githubusercontent.com/86273862/166084396-bf21f238-8781-44cb-acf0-e926c6045326.png)
+
 
 ## Replay Messages
 TBC 
