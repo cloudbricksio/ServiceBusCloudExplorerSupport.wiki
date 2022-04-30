@@ -33,7 +33,7 @@ The name of the logged-in user will appear in the application top bar. To log ou
 The default method to authenticate to Service Bus entities is via user's Azure AD identity. 
 <div>
 <a target="_blank" href="https://user-images.githubusercontent.com/86273862/165916917-aca22da7-8946-48d1-a07c-5d364384748c.png">
-<img width="50%" src="https://user-images.githubusercontent.com/86273862/165916917-aca22da7-8946-48d1-a07c-5d364384748c.png" />
+<img src="https://user-images.githubusercontent.com/86273862/165916917-aca22da7-8946-48d1-a07c-5d364384748c.png" />
 </a>
 </div>
 
@@ -43,7 +43,11 @@ In addition to that; the following permissions might be needed:
    - To peek or receive messages via user identity; users need `Azure Service Bus Data Receiver` permission.
 
 The following screenshot is showing the permissions applied on a Resource Group level:
-![Required Permissions](https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png">
+<img width="50%" src="https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png" />
+</a>
+</div>
 
 # Explore Service Bus Entities
 On the left sidebar, a tree of all namespaces in which the logged-in user have access to will show up. Users can expand nodes of the tree, which will load selected entities i.e. topics, queues and subscriptions on demand. Multiple namespaces can be expanded at the same time:
