@@ -147,7 +147,13 @@ By default even if JSON file includes messages with `messageId` property; the ap
 
 
 ## Peek Messages
-TBC
+To peek a single or multiple messages; switch to `peek` tab, select number of messages to peek and click `peek` button.
+
+**Note** this uses the [Peek-Lock message operation](https://docs.microsoft.com/en-us/rest/api/servicebus/peek-lock-message-non-destructive-read). After
+reading the message the lock is released via an `abandon` operation which will increase `deliveryCount` and potentially could move the message to `dead-letter` queue if max retry count reached.
+
+![image](https://user-images.githubusercontent.com/86273862/166083639-6c274919-da3d-4887-b756-96860b27c276.png)
+ 
 
 ## Receive Messages
 TBC
