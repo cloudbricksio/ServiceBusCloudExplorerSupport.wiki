@@ -70,7 +70,11 @@ Users can filter topic and queues by name to narrow down the tree to a subset or
 ## Message counts
 In left sidebar you can see `active` and `dead-lettered` message counts for all entities in the format: `[active], [dead-lettered]`.
 
-![image](https://user-images.githubusercontent.com/86273862/165923275-0135c920-285b-4177-be68-04687af83e74.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165923275-0135c920-285b-4177-be68-04687af83e74.png">
+<img src="https://user-images.githubusercontent.com/86273862/165923275-0135c920-285b-4177-be68-04687af83e74.png" />
+</a>
+</div>
  
 
 ## Select entities
