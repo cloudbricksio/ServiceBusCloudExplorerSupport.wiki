@@ -16,7 +16,7 @@ Users have to consent on the following:
 
 <div>
 <a target="_blank" href="https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG">
-<img width="100%" src="https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG" />
+<img width="50%" src="https://user-images.githubusercontent.com/86273862/161950698-aff5c0d9-2a4a-4ea4-a7e7-fab45e8f212d.PNG" />
 </a>
 </div>
 
