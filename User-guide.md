@@ -101,17 +101,29 @@ Browse messages enables users to browse all messages in `queues` and `subscripti
 ### Filtering
 Use the filtering functionality to filter rows of the grid via a particular criteria. 
 
-![image](https://user-images.githubusercontent.com/86273862/165926540-147b2cab-33ac-42cd-b3d9-ade10822edd2.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165926540-147b2cab-33ac-42cd-b3d9-ade10822edd2.png">
+<img src="https://user-images.githubusercontent.com/86273862/165926540-147b2cab-33ac-42cd-b3d9-ade10822edd2.png" />
+</a>
+</div>
 
 ### Show/Hide columns
 Browse messages grid by-default displays few of the most important columns. However, you can use the show/hide column features to control what should be displayed.
 
-![image](https://user-images.githubusercontent.com/86273862/165927035-5d982e3d-7203-4e3e-9abd-0e1f845b4ffe.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165927035-5d982e3d-7203-4e3e-9abd-0e1f845b4ffe.png">
+<img src="https://user-images.githubusercontent.com/86273862/165927035-5d982e3d-7203-4e3e-9abd-0e1f845b4ffe.png" />
+</a>
+</div>
 
 ### Ordering
 Use the ordering functionality to order by any column ascending or descending.
 
-![image](https://user-images.githubusercontent.com/86273862/165927554-3ea7618b-7f4e-46f0-b9fe-f4101243cdc6.png)
+<div>
+<a target="_blank" href="https://user-images.githubusercontent.com/86273862/165927554-3ea7618b-7f4e-46f0-b9fe-f4101243cdc6.png">
+<img src="https://user-images.githubusercontent.com/86273862/165927554-3ea7618b-7f4e-46f0-b9fe-f4101243cdc6.png" />
+</a>
+</div>
 
 ### Apply limit
 If you're dealing with a large number of messages you can use the limit dropdown to define an approximate number of messages to retrieve to save time and resources. 
