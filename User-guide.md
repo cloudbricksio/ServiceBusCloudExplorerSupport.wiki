@@ -147,12 +147,16 @@ By default even if JSON file includes messages with `messageId` property; the ap
 
 
 ## Peek Messages
-To peek a single or multiple messages; switch to `peek` tab, select number of messages to peek and click `peek` button.
+Peeking is a *Non-destructive Read* operation of messages. To peek a single or multiple messages; switch to `peek` tab, select number of messages to peek and click `peek` button.
 
 **Note** this uses the [Peek-Lock message operation](https://docs.microsoft.com/en-us/rest/api/servicebus/peek-lock-message-non-destructive-read). After
 reading the message the lock is released via an `abandon` operation which will increase `deliveryCount` and potentially could move the message to `dead-letter` queue if max retry count reached. This could be useful in some testing scenarios, however, if you want to read messages without locking please use [Browse Messages](#browse-messages) instead.
 
 ![image](https://user-images.githubusercontent.com/86273862/166083639-6c274919-da3d-4887-b756-96860b27c276.png)
+
+Peeked messages will show up in `Event Log` view. Click on status or message URLs to see all the details of loaded messages and the entire operation.
+
+![image](https://user-images.githubusercontent.com/86273862/166084115-39d27e90-0f56-484b-9578-6fc0f8db4374.png)
  
 
 ## Receive Messages
