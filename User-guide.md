@@ -138,6 +138,7 @@ To send messages switch to `Send` tab. Sending messages requires sender permissi
 
 ![image](https://user-images.githubusercontent.com/86273862/165932313-ed93d3e5-2778-4a15-930a-7f18395f1da4.png)
 
+For documentation on each of those fields, please check relevant properties in [Message Schema](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest) 
 
 ### Import Messages
 To send multiple messages you can switch to `Import mode` where you can upload a JSON file with an array of messages following schema defined [here](https://docs.microsoft.com/en-us/javascript/api/@azure/service-bus/servicebusmessage?view=azure-node-latest). 
