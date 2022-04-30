@@ -45,7 +45,7 @@ In addition to that; the following permissions might be needed:
 The following screenshot is showing the permissions applied on a Resource Group level:
 <div>
 <a target="_blank" href="https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png">
-<img width="50%" src="https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png" />
+<img src="https://user-images.githubusercontent.com/86273862/161949054-522fa704-762a-447c-a94a-2c20d47dc5a1.png" />
 </a>
 </div>
 
