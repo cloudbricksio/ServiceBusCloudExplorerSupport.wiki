@@ -6,8 +6,8 @@ Cloud Bricks guarantee that Service Bus Cloud Explorer ([Azure Static Web App](h
 
 # Support
 
-We offer **Next Business Day (AEST/Melbourne)** technical support for failures in Service Bus Cloud Explorer (front-end application). 
-Cloud Bricks is not liable for supporting any failures in downstream dependencies like "Azure Service Bus", "Azure Resource Manager" and "Azure Active Directory". Cloud Bricks is not offering any compensation or credits or refunds towards a portion of your monthly subscription fees when support requests wasn't addressed within target period. If you're not happy with the service you can cancel subscription any time.
+We offer **next business day (AEST/Melbourne)** **technical support** response for failures in Service Bus Cloud Explorer (front-end application). 
+Cloud Bricks is not liable for supporting any failures in upstream dependencies like "Azure Service Bus", "Azure Resource Manager" and "Azure Active Directory". Cloud Bricks is not offering any compensation or credits or refunds towards a portion of your monthly subscription fees when support requests wasn't addressed within target period. If you're not happy with the service you can cancel subscription any time.
 
 
 # Terms
