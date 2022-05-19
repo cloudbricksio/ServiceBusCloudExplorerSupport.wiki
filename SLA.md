@@ -1,6 +1,6 @@
 The following document describes Service Level Agreement between Customers and Cloud Bricks in regards to Service Bus Cloud Explorer product
 
-# SLA Summary
+# Availability
 Cloud Bricks guarantee that Service Bus Cloud Explorer ([Azure Static Web App](https://azure.microsoft.com/en-au/support/legal/sla/app-service-static/)) will be **available 99.95%** of the time for paid customers, however, we cannot offer any compensation, credits or refunds towards a portion of your monthly subscription fees where availability was impacted and below our target. If you're not happy with the service you can cancel subscription any time.
 
 
