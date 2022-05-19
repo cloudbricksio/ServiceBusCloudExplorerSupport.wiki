@@ -12,6 +12,6 @@ Cloud Bricks is not liable for supporting any failures in downstream dependencie
 
 # Terms
 * **"Cloud Bricks"**, **"we"**: Cloud Bricks | ABN: 46 419 121 674
-* **"Customers"**, **"Customer"**, **you**: Paid customers for Service Bus Cloud Explorer product
+* **"Customers"**, **"Customer"**, **you**: Paid customers for Service Bus Cloud Explorer product. No SLA during the first 30 days trial period. 
 * **"Service Bus Cloud Explorer"**: [Service Bus Cloud Explorer](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cloudbricks1626490617482.service_bus_sas_1?tab=Overview)
 * **"failure"**: When customer is unable to perform any of publicly documented features in Service Bus Cloud Explorer.
