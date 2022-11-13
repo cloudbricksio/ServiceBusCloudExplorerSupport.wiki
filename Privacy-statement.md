@@ -45,4 +45,4 @@ Cloud Bricks reserve the right to update or change this Privacy Policy at any ti
 
 ## Contact Information
 
-For any questions or concerns regarding the privacy policy, please send us an email to ahmed@cloudbricks.io.
+For any questions or concerns regarding the privacy policy, please send us an email to info@cloudbricks.io.
