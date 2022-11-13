@@ -23,10 +23,11 @@ The security of your personal information is important to us, however, remember 
 - Users can only perform actions on Service Bus entities where they have been granted relevant access already via Access Control (IAM).
 - All API endpoints are protected via Oauth2 Authorization code flow with PKCE. Authorization server: Azure Active Directory.
 - Legacy implicit and hybrid flows are disabled in Authorization server.
-- Security audit for NPM packages is performed on every pipeline with zero >= moderate vulnerabilities as a pass condition for both API and Single Page App.
+- All data we store or transmit is encrypted at rest and on transit.
+- A security audit for all 3rd party packages is performed on every pipeline with zero >= moderate vulnerabilities as a pass condition.
 
 ![image](https://user-images.githubusercontent.com/1836266/201509458-3c376d78-5e18-4ceb-968e-220146c56e14.png)
-- All data we store or transmit is encrypted at rest and on transit.
+
 
 ## PII user data we store
 ### User's Email address
