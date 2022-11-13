@@ -18,13 +18,13 @@ Where necessary, this app can use cookies, local storage, session storage to sto
 The security of your personal information is important to us, however, remember that no method of transmission over the Internet, or method of electronic storage, is 100% secure. While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee its absolute security.
 
 ### Security profile
-- None of user's Azure Service Bus traffic goes into Cloud Bricks owned systems. 
-- All of user's Azure and Azure Service Bus data including messages, namespaces, topics, subscriptions are moving from user local machines (via a Single Page App) to Microsoft Azure relevant APIs directly without going through Cloud Bricks systems.
+- None of user's Azure Service Bus data traffic passes through or stored in Cloud Bricks systems. 
+- All of user's Azure and Azure Service Bus data including messages, namespaces, topics, subscriptions are moving from user local machine (via a Single Page App) to Microsoft Azure APIs directly without going through Cloud Bricks.
 - Users can only perform actions on Service Bus entities where they have been granted relevant access already via Access Control (IAM).
-- All API endpoints are protected via Oauth2 Authorization code flow with PKCE. Authorization server: Azure Active Directory.
-- Legacy implicit and hybrid flows are disabled in Authorization server.
+- All API endpoints are protected via Oauth2 Authorization code flow with PKCE using Azure Active Directory as Authorization server.
+- Legacy implicit and hybrid Oauth2 flows are disabled in Authorization server.
 - All data is encrypted at rest and on transit.
-- A security audit for all 3rd party packages is performed on every pipeline with zero >= moderate vulnerabilities as a pass condition.
+- A security audit of all 3rd party packages is performed on every pipeline with zero (>= moderate) vulnerabilities as a pass condition.
 
 ![image](https://user-images.githubusercontent.com/1836266/201509458-3c376d78-5e18-4ceb-968e-220146c56e14.png)
 
