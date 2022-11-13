@@ -17,16 +17,24 @@ Where necessary, this app can use cookies, local storage, session storage to sto
 
 The security of your personal information is important to us, however, remember that no method of transmission over the Internet, or method of electronic storage, is 100% secure. While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee its absolute security.
 
-### Security notes
-- None of your Azure Service Bus traffic goes into Cloud Bricks owned systems. 
-- All of your Azure and Azure Service Bus data including messages, namespaces, topics, subscriptions are moving from user local machines (via a Single Page App) to Microsoft Azure relevant APIs directly without Cloud Bricks being involved.
-- Users of the app can only perform actions on Service Bus entities where they have been granted relevant access already via Access Control (IAM).
+### Security profile
+- None of user's Azure Service Bus traffic goes into Cloud Bricks owned systems. 
+- All of user's Azure and Azure Service Bus data including messages, namespaces, topics, subscriptions are moving from user local machines (via a Single Page App) to Microsoft Azure relevant APIs directly without going through Cloud Bricks systems.
+- Users can only perform actions on Service Bus entities where they have been granted relevant access already via Access Control (IAM).
+- All API endpoints are protected via Oauth2 Authorization code flow with PKCE. Authorization server: Azure Active Directory.
+- Legacy implicit and hybrid flows are disabled in Authorization server.
+- Security audit for NPM packages is performed on every pipeline with zero >= moderate vulnerabilities as a pass condition for both API and Single Page App.
 
-## Data we store
+![image](https://user-images.githubusercontent.com/1836266/201509458-3c376d78-5e18-4ceb-968e-220146c56e14.png)
 
-Service Bus Cloud Explorer securely stores very basic information (i.e., email address) of the single user who creates the SaaS subscription for an organization via Azure Marketplace. This information is shared with us securely via Azure Marketplace in association with the subscription.
-Once the SaaS subscription is cancelled, this information will be permanently deleted in not more than 48 hours from cancelling the subscription. 
 
+## PII user data we store
+### User's Email address
+Service Bus Cloud Explorer stores the **email address** of the single user who creates the SaaS subscription for an organization via Azure Marketplace. This data point is essential to communicate with consumers regarding any issues in the service. This data point is shared with us securely via Azure Marketplace in association with the subscription. Once the SaaS subscription is cancelled; data point will be deleted in not more than 48 hours. 
+
+## Other user data we store
+### Azure AD tenant Id
+Service Bus Cloud Explorer stores the Azure AD tenant Id of the user who creates the SaaS subscription for an organization. This data point is essential to grant other people in user's directory access to the service. This data point is shared with us securely via Azure Marketplace in association with the subscription. Once the SaaS subscription is cancelled; data point will be deleted in not more than 48 hours. 
 
 ## Changes To This Privacy Policy
 
