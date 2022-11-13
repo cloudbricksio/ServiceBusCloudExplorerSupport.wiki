@@ -26,7 +26,7 @@ The security of your personal information is important to us, however, remember 
 - Security audit for NPM packages is performed on every pipeline with zero >= moderate vulnerabilities as a pass condition for both API and Single Page App.
 
 ![image](https://user-images.githubusercontent.com/1836266/201509458-3c376d78-5e18-4ceb-968e-220146c56e14.png)
-
+- All data we store or transmit is encrypted at rest and on transit.
 
 ## PII user data we store
 ### User's Email address
