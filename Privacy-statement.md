@@ -5,7 +5,7 @@ Cloud Bricks takes your privacy seriously. To better protect your privacy, we pr
 
 ## Collection of Routine Information
 
-Service Bus Cloud Explorer tracks basic information about their users. This information includes, but is not limited to, IP addresses, browser details, timestamps and referring pages. None of this information can personally identify specific user to Service Bus Cloud Explorer. The information is tracked for routine administration and maintenance purposes.
+Service Bus Cloud Explorer tracks basic information about their users. This information includes, but is not limited to, IP addresses, browser details, timestamps and referring pages. None of this information can personally identify specific user to Cloud Bricks. The information is tracked for routine administration and maintenance purposes.
 
 
 ## Cookies
@@ -19,7 +19,7 @@ The security of your personal information is important to us, however, remember 
 
 ### Security profile
 - None of user's Azure Service Bus data traffic passes through or stored in Cloud Bricks systems. 
-- All of user's Azure and Azure Service Bus data including messages, namespaces, topics, subscriptions are moving from user local machine (via a Single Page App) to Microsoft Azure APIs directly without going through Cloud Bricks.
+- All of user's Azure and Azure Service Bus data like messages, namespaces, topics, subscriptions are moving from user local machine (a Single Page App) to Microsoft Azure APIs directly without going through Cloud Bricks.
 - Users can only perform actions on Service Bus entities where they have been granted relevant access already via Access Control (IAM).
 - All API endpoints are protected via Oauth2 Authorization code flow with PKCE using Azure Active Directory as Authorization server.
 - Legacy implicit and hybrid Oauth2 flows are disabled in Authorization server.
@@ -31,11 +31,11 @@ The security of your personal information is important to us, however, remember 
 
 ## PII user data we store
 ### User's Email address
-Service Bus Cloud Explorer stores the **email address** of the single user who creates the SaaS subscription for an organization via Azure Marketplace. This data point is essential to communicate with consumers regarding any issues in the service. This data point is shared with us securely via Azure Marketplace in association with the subscription. Once the SaaS subscription is cancelled; data point will be deleted in not more than 48 hours. 
+Service Bus Cloud Explorer stores the **email address** of the single user who creates the SaaS subscription for an organization via Azure Marketplace. This data point is shared with us via Azure Marketplace in association with the subscription and is essential to communicate with consumers regarding setup or service information. Once the SaaS subscription is cancelled; data point will be deleted in not more than 48 hours. 
 
 ## Other user data we store
 ### Azure AD tenant Id
-Service Bus Cloud Explorer stores the Azure AD tenant Id of the user who creates the SaaS subscription for an organization. This data point is essential to grant other people in user's directory access to the service. This data point is shared with us securely via Azure Marketplace in association with the subscription. Once the SaaS subscription is cancelled; data point will be deleted in not more than 48 hours. 
+Service Bus Cloud Explorer stores the Azure AD tenant Id of the user who creates the SaaS subscription for an organization. This data point is shared with us securely via Azure Marketplace in association with the subscription and is essential to grant other people in user's directory access to the service. Once the SaaS subscription is cancelled; data point will be deleted in not more than 48 hours. 
 
 ## Changes To This Privacy Policy
 
