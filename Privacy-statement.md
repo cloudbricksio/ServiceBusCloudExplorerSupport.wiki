@@ -35,7 +35,7 @@ Service Bus Cloud Explorer stores the **email address** of the single user who c
 
 ## Other user data we store
 ### Azure AD tenant Id
-Service Bus Cloud Explorer stores the Azure AD tenant Id of the user who creates the SaaS subscription for an organization. This data point is shared with us securely via Azure Marketplace in association with the subscription and is essential to grant other people in user's directory access to the service. Once the SaaS subscription is cancelled; data point will be deleted in not more than 48 hours. 
+Service Bus Cloud Explorer stores the Azure AD tenant Id of the user who creates the SaaS subscription for an organization. This data point is shared with us via Azure Marketplace in association with the subscription and is essential to grant other people in user's directory access to the service. Once the SaaS subscription is cancelled; data point will be deleted in not more than 48 hours. 
 
 ## Changes To This Privacy Policy
 
