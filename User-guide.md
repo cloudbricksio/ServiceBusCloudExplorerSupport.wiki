@@ -273,7 +273,21 @@ All replay operations will be show up in `Event Log` table.
 </a>
 </div>
 
+# Authenticate via Azure Active Directory Client Id & Secret
  
+In some cases users might want to authenticate via providing an Azure AD Client Id & Secret. This comes very handy when access is being granted to an Azure Active Directory service principal or app registration, where users who own the service principal/app registration would be able to test Service Bus  integrations without being granted any other permissions or share secrets.
+
+To change to Azure Active Directory Client Id & Secret authentication; select `Client Secret` from `Authentication` radio button group. 
+
+**Properties**
+
+- **Tenant Id**: The Id of the Azure Active Directory tenant where the service principal belongs to. By default logged in user sign in tenant id will be populated but users can change to any tenant id.
+- **Client Id**: The client id of the service principal that have permissions on Service Bus.
+- **Client Secret**: The client secret of the service principal that have permissions on Service Bus.
+
+![image](https://user-images.githubusercontent.com/1836266/204080670-081fce68-766f-4cef-94ba-64e3d8c14f03.png)
 
 
+
+ 
 
