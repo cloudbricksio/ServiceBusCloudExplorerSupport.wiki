@@ -86,19 +86,6 @@ Users can set selected entity by clicking a topic, queue or subscription on the 
 </a>
 </div>
 
-## JSON messages support
-For messages that contains JSON payloads; users are able to operate on message fields individually which provides lots of benefits when dealing with large number of messages.
-
-### Ability to display message JSON fields
-By default, only default service bus message properties are displayed in the grid. To display message JSON fields, click on `Columns` and select required columns from the available list of JSON fields. All JSON fields will be prefixed with `Body.` to indicate they belong to message body.
-
-![image](https://user-images.githubusercontent.com/1836266/204081078-1d26c889-f217-400f-bac0-0425b122fcb3.png)
-
-
-### Ability to filter by message JSON fields
-To search/filter but an individual message JSON field, click on `Filters`. You should see all JSON fields (in all object levels) listed in `Columns` and available to be used to filter grid rows. All JSON fields will be prefixed with `Body.` to indicate they belong to message body.
-
-![image](https://user-images.githubusercontent.com/1836266/204080936-57ef4f6f-0da2-4f0e-ab9c-79d79f7ccb39.png)
 
 
 # Access Service Bus Messages
@@ -139,6 +126,21 @@ Use the ordering functionality to order by any column ascending or descending.
 <img src="https://user-images.githubusercontent.com/86273862/165927554-3ea7618b-7f4e-46f0-b9fe-f4101243cdc6.png" />
 </a>
 </div>
+
+### JSON messages support
+For messages that contains JSON payloads; users are able to operate on message fields individually which provides lots of benefits when dealing with large number of messages.
+
+#### Ability to display message JSON fields
+By default, only default service bus message properties are displayed in the grid. To display message JSON fields, click on `Columns` and select required columns from the available list of JSON fields. All JSON fields will be prefixed with `Body.` to indicate they belong to message body.
+
+![image](https://user-images.githubusercontent.com/1836266/204081078-1d26c889-f217-400f-bac0-0425b122fcb3.png)
+
+
+#### Ability to filter by message JSON fields
+To search/filter but an individual message JSON field, click on `Filters`. You should see all JSON fields (in all object levels) listed in `Columns` and available to be used to filter grid rows. All JSON fields will be prefixed with `Body.` to indicate they belong to message body.
+
+![image](https://user-images.githubusercontent.com/1836266/204080936-57ef4f6f-0da2-4f0e-ab9c-79d79f7ccb39.png)
+
 
 ### Apply limit
 If you're dealing with a large number of messages you can use the limit dropdown to define an approximate number of messages to retrieve to save time and resources. 
