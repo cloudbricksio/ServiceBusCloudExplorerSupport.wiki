@@ -2,10 +2,9 @@ The following steps is showing how to setup your tenant users to have access to 
 
 ## Prerequisites
 Before installing Service Bus Cloud Explorer you will need the following prerequisites
-1- An Azure Subscription and a Resource Group to host the SaaS resource.
-2- You will need to register `Microsoft.ServiceBus` provider into any of the Azure Subscriptions in your organization. If you already have any Service Bus namespaces the provider will be registered for you already and you don't have to do anything.
+* You will need to register `Microsoft.ServiceBus` provider into any of the Azure Subscriptions in your organization. If you already have any Service Bus Namespaces; the provider will be registered for you already and you don't need to do anything.
 
-![image](https://user-images.githubusercontent.com/1836266/213411709-74986bbf-13d4-43d9-ad07-79a732698ae6.png)
+   ![image](https://user-images.githubusercontent.com/1836266/213411709-74986bbf-13d4-43d9-ad07-79a732698ae6.png)
 
 
 ## Creating SaaS subscription in Azure Portal
