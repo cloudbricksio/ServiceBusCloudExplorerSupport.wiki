@@ -11,7 +11,7 @@ Before installing Service Bus Cloud Explorer you will need the following prerequ
 First a SaaS subscription need to be created from Azure Portal or [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cloudbricks1626490617482.service_bus_sas_1?tab=Overview). The following steps is showing how to create the subscription from Azure Portal.
 <br>
 <br>
-**Step 1 -** Navigate to Service Bus Cloud Explorer from either Azure Portal by searching for `Service Bus Cloud Explorer` 
+**Step 1 -** Navigate to Service Bus Cloud Explorer from Azure Portal by searching for `Service Bus Cloud Explorer` 
 
 ![image](https://user-images.githubusercontent.com/1836266/214309743-146dad81-8983-4509-a3d6-d2e21f1d49da.png)
 
