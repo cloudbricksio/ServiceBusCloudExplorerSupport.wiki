@@ -31,11 +31,13 @@ or by visiting this URL in Azure Marketplace: [Service Bus Cloud Explorer](https
 
 <br>
 <br>
+
 **Step 4 -** Review all details including product, plan, terms of use and cost information. If everything looks good, click `Subscribe`
 
 ![image](https://user-images.githubusercontent.com/86273862/161960889-e8a6adf1-c710-47e6-8a78-ca78bde6a518.png)
 <br>
 <br>
+
 **Step 5-** Wait for few minutes until the button `Configure account now` button is enabled. Then click the button to be redirected to Service Bus Explorer App to finish setup and activate subscription.
 
 ![028](https://user-images.githubusercontent.com/86273862/162335786-8d83285c-20eb-4f10-87a3-7d12a01808e4.png)
