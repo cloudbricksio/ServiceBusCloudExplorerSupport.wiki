@@ -27,7 +27,8 @@ or by visiting this URL in Azure Marketplace: [Service Bus Cloud Explorer](https
 
 **Step 3 -** Choose the Azure Subscription and the Resource group where the SaaS resource will be created in and provide a name for the SaaS resource and continue to the next step.
 
-![025](https://user-images.githubusercontent.com/86273862/161959513-93453340-183e-4354-8897-bceb1f5d5f21.png)
+![image](https://user-images.githubusercontent.com/1836266/214311575-1fe4655d-a9f6-4976-b5ed-e8bf83e121bb.png)
+
 <br>
 <br>
 **Step 4 -** Review all details including product, plan, terms of use and cost information. If everything looks good, click `Subscribe`
