@@ -1,4 +1,4 @@
-## Validate Connectivity to Azure Resource Manager APIs
+## Validate connectivity to Azure Resource Manager APIs
 To validate your client connectivity to Azure Resource Manager API, which drives the left-hand side tree in the App:
 
 1. Login to Azure CLI:
