@@ -322,7 +322,7 @@ In certain situations, users may need to log in to Azure tenants via guest accou
 
 ![image](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/assets/1836266/de71e1ba-1f93-416f-b2a2-6a4a63966ead)
 
-5. Enter the domain name of the organization you want to sign in to:
+5. Enter the domain name of the organization you want to sign in to and click `Next`:
 
 ![image](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/assets/1836266/7015f6e3-eaea-4e82-a0c1-14ec6476505e)
 
@@ -332,6 +332,7 @@ In certain situations, users may need to log in to Azure tenants via guest accou
 
 ![image](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/assets/1836266/4228b737-72e0-43f9-8144-8991170ff78c)
 
+User will be redirected back to the app.
 
 
 
