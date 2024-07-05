@@ -308,7 +308,7 @@ To change to Azure Active Directory Client Id & Secret authentication; select `C
 
 In certain situations, users may need to log in to Azure tenants via guest accounts. To support this, users can change the sign-in flow to log into the tenant where they are guest users, instead of the default home tenant. Follow the instructions below if you need to control the tenant to sign in to:
 
-1. If needed logout of your current account via logout button on the top right corner.
+1. If needed, logout of your current account via logout button on the top right corner.
 
 2. When prompted to log-in, click `Use another account`:
 
