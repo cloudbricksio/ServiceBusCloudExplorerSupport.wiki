@@ -304,6 +304,35 @@ To change to Azure Active Directory Client Id & Secret authentication; select `C
 
 ![image](https://user-images.githubusercontent.com/1836266/204080670-081fce68-766f-4cef-94ba-64e3d8c14f03.png)
 
+# Login using a guest account
+
+In certain situations, users may need to log in to Azure tenants via guest accounts. To support this, users can change the sign-in flow to log into the tenant where they are guest users, instead of the default home tenant. Follow the instructions below if you need to control the tenant to sign in to:
+
+1. If needed logout of your current account via logout button on the top right corner.
+
+2. When prompted to log-in, click `Use another account`:
+
+![image](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/assets/1836266/0269e9d7-def2-47a3-9537-2da88e6988b7)
+
+3. Click `Sign-in options`:
+
+![image](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/assets/1836266/3d14e702-8845-4114-aa1c-d25b009198d8)
+
+4. Click `Sign in to an organization`
+
+![image](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/assets/1836266/de71e1ba-1f93-416f-b2a2-6a4a63966ead)
+
+5. Enter the domain name of the organization you want to sign in to:
+
+![image](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/assets/1836266/7015f6e3-eaea-4e82-a0c1-14ec6476505e)
+
+(Tip: In Azure Portal you can get a list of all directories you have access to and the domain of each directory using `settings` icon in the top left corner `Portal settings` -> `Directories + subscriptions`)
+
+6. Finally, select or log-in to your account:
+
+![image](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/assets/1836266/4228b737-72e0-43f9-8144-8991170ff78c)
+
+
 
 
  
