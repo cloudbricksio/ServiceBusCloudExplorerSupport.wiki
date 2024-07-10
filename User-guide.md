@@ -314,9 +314,6 @@ Simply change the URL that you use to get to the app from `https://servicebus.cl
 
 Example: `https://servicebus.cloudbricks.io/?tenantId=9331b95f-a1dd-4a21-b122-502fda5dff74`
 
-Please note the following:
-* If `tenantId` query string parameter is provided and its different from current logged in account `tenantId`; user will be logged out and redirected to login via `tenantId` in query string.
-* If `tenantId` query string parameter is **not** provided; user will log in through their home tenants.
 
 ## Option 2 - Via Microsoft Log-in flow 
 
