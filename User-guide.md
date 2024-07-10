@@ -308,6 +308,18 @@ To change to Azure Active Directory Client Id & Secret authentication; select `C
 
 In certain situations, users may need to log in to Azure tenants via guest accounts. To support this, users can change the sign-in flow to log into the tenant where they are guest users, instead of the default home tenant. Follow the instructions below if you need to control the tenant to sign in to:
 
+## Option 1 - Via App URL
+
+Simply change the URL that you use to get to the app from `https://servicebus.cloudbricks.io/` to `https://servicebus.cloudbricks.io/?tenantId=<guest directory tenant id>`. Where `<guest directory tenant id>` is the id of the directory you are a guest user in.
+
+Example: `https://servicebus.cloudbricks.io/?tenantId=9331b95f-a1dd-4a21-b122-502fda5dff74`
+
+Please note the following:
+* If `tenantId` query string parameter is provided and its different from current logged in account `tenantId`; user will be logged out and redirected to login via `tenantId` in query string.
+* If `tenantId` query string parameter is **not** provided; user will log in through their home tenants.
+
+## Option 2 - Via Microsoft Log-in flow 
+
 1. If needed, logout of your current account via logout button on the top right corner.
 
 2. When prompted to log-in, click `Use another account`:
