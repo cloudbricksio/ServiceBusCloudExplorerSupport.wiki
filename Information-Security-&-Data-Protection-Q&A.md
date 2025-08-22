@@ -1,5 +1,3 @@
-# Information Security & Data Protection Q&A
-
 We take security and privacy seriously at Cloud Bricks.  
 This page answers the most common security and compliance questions about **Service Bus Cloud Explorer (SBCE)**.  
 
