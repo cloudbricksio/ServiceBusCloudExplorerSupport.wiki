@@ -105,7 +105,6 @@ No.
 ## Contact
 
 For any security or compliance questions, please reach out:  
-
 📧 info@cloudbricks.io  
 
 ---
