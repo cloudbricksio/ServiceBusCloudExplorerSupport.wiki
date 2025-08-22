@@ -67,7 +67,7 @@ Yes – all employees are under confidentiality and data protection agreements.
 ## Information Security
 
 **Do you hold ISO certifications?**  
-Not directly. SBCE runs fully on **Microsoft Azure**, which is ISO 27001, ISO 27701, and SOC 2 certified.  
+Not directly, however, SBCE runs fully on **Microsoft Azure**, which is ISO 27001, ISO 27701, and SOC 2 certified. [More Information](https://learn.microsoft.com/en-us/azure/compliance/).  
 
 **How do you secure access?**  
 - Entra ID (Azure AD) with **RBAC**  
