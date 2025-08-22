@@ -106,10 +106,7 @@ No.
 
 For any security or compliance questions, please reach out:  
 
-**Ahmed Elharouny**  
-Founder & Senior Consultant  
-📧 ahmed@cloudbricks.io  
-📞 +61 452 090 517  
+📧 info@cloudbricks.io  
 
 ---
 
