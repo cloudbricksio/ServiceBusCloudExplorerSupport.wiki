@@ -94,7 +94,7 @@ Yes – annually and after major changes.
 - Continuous monitoring of logs, privileged access, and suspicious activity  
 
 **How do you ensure availability?**  
-- Deployed across **3+ datacenters** with global CDN  
+- App is deployed through a global CDN (Content Delivery Network)
 - SLA available here: [SLA – Availability](https://github.com/cloudbricksio/ServiceBusCloudExplorerSupport/wiki/SLA#availability)  
 
 **Do you use AI in SBCE?**  
