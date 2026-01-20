@@ -20,6 +20,9 @@ Users have to consent on the following:
 </a>
 </div>
 
+#### Provide Admin Consent on behalf of users
+If your organization prefers not to prompt every user for consent, a Global Administrator (or Privileged Role Administrator) can grant consent once on behalf of all users. Please follow [Provide Admin Consent](./Provide-Admin-Consent) page for how-to instructions to set this up.
+
 ## Log out
 The name of the logged-in user will appear in the application top bar. To log out; click on user name and click `log out` button from the popup menu.
 
