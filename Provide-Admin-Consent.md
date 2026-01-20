@@ -50,6 +50,7 @@ Typically you must be signed in as one of the following roles:
 4.  Click: Grant admin consent for `<Tenant Name>`
 5.  Confirm the action
 
+
 ✅ Consent is now granted once for **all users in your tenant**
 
 
